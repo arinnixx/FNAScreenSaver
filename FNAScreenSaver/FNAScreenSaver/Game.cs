@@ -7,6 +7,9 @@ using System;
 
 namespace FNAScreenSaver
 {
+    /// <summary>
+    /// Главная форма для управления снежинками
+    /// </summary>
     public class Game : Microsoft.Xna.Framework.Game
     {
         private GraphicsDeviceManager graphics;
@@ -26,6 +29,9 @@ namespace FNAScreenSaver
         const int MinSpeed = 2;
         const int MaxSpeed = 8;
 
+        /// <summary>
+        /// Инициализирует новый экземпляр класса Game
+        /// </summary>
         public Game()
         {
             graphics = new GraphicsDeviceManager(this);
@@ -63,7 +69,7 @@ namespace FNAScreenSaver
 
         private void CreateSnowflakes()
         {
-            for (int i = 0; i < SnowflakesCount; i++)
+            for (var i = 0; i < SnowflakesCount; i++)
             {
                 snowflakes.Add(new Snowflake
                 {
